@@ -1,0 +1,38 @@
+#!/bin/bash
+
+STATE_DIR="$HOME/.local/state/omarchy"
+DATA_FILE="$STATE_DIR/agent-skills-data.json"
+mkdir -p "$STATE_DIR"
+
+case "$1" in
+  check)
+    if ! command -v npx >/dev/null 2>&1; then
+      echo '{"error":"missing_npx","total":0,"updates":[],"skills":[],"checkedAt":""}' > "$DATA_FILE"
+      exit 0
+    fi
+    if ! command -v jq >/dev/null 2>&1; then
+      echo '{"error":"missing_jq","total":0,"updates":[],"skills":[],"checkedAt":""}' > "$DATA_FILE"
+      exit 0
+    fi
+    OUT=$(npx --yes skills check -g --json 2>/dev/null)
+    if echo "$OUT" | jq -e 'type == "array"' >/dev/null 2>&1; then
+      NOW=$(date +"%H:%M")
+      echo "$OUT" | jq --arg now "$NOW" '{
+        error: "",
+        total: length,
+        updates: [.[] | select(.status != "up_to_date") | {name: .name, source: .source, status: .status}],
+        skills: [.[] | {name: .name, source: .source, status: .status}],
+        checkedAt: $now
+      }' > "$DATA_FILE"
+    fi
+    ;;
+  update)
+    if ! command -v npx >/dev/null 2>&1; then
+      exit 1
+    fi
+    npx --yes skills update -g -y >/dev/null 2>&1
+    STATUS=$?
+    "$0" check
+    exit $STATUS
+    ;;
+esac

@@ -1,0 +1,27 @@
+{
+  "title": "Agent Skills",
+  "tooltip.ok": "Agent Skills aggiornate\nClic sinistro: apri dettagli\nClic destro: controlla ora",
+  "tooltip.checking": "Controllo aggiornamenti Agent Skills…",
+  "tooltip.updating": "Aggiornamento Agent Skills in corso…",
+  "tooltip.error": "Agent Skills: dipendenze mancanti\nClic sinistro per i dettagli",
+  "tooltip.updates": {
+    "one": "%1 aggiornamento Agent Skill disponibile\nClic sinistro: apri dettagli\nClic destro: ricontrolla",
+    "other": "%1 aggiornamenti Agent Skill disponibili\nClic sinistro: apri dettagli\nClic destro: ricontrolla"
+  },
+  "status.checking": "Controllo repository GitHub…",
+  "status.updating": "Aggiornamento skill in corso nel pannello…",
+  "status.error.npx": "Node.js / npx non è installato.\nInstalla Node.js per controllare e aggiornare le skill.",
+  "status.error.jq": "jq non è installato.\nEsegui: sudo pacman -S jq",
+  "status.ok": {
+    "one": "%1 skill aggiornata",
+    "other": "Tutte le %1 skill sono aggiornate"
+  },
+  "status.updates": {
+    "one": "%1 aggiornamento disponibile (su %2)",
+    "other": "%1 aggiornamenti disponibili (su %2)"
+  },
+  "checked.at": "Ultimo controllo alle %1",
+  "btn.check": "Controlla ora",
+  "btn.update": "Aggiorna tutto",
+  "btn.updating": "Aggiornamento…"
+}
