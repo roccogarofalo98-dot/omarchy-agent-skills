@@ -18,7 +18,7 @@ A native bar widget and popup card for [Omarchy](https://omarchy.org) to monitor
 ## Installation
 
 ```bash
-omarchy plugin install https://github.comroccogarofalo98-dot/omarchy-agent-skills
+omarchy plugin install https://github.com/roccogarofalo98-dot/omarchy-agent-skills
 omarchy bar put rocco.agent-skills --section right
 ```
 
