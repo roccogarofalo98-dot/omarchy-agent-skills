@@ -26,3 +26,9 @@ omarchy bar put rocco.agent-skills --section right
 
 - **Left-click:** Open the Agent Skills card to inspect installed skills or click **Update all**.
 - **Right-click:** Force an immediate check for updates.
+
+## Removal
+
+```bash
+omarchy plugin remove rocco.agent-skills
+```
