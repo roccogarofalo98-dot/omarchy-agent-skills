@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "rocco.agent-skills",
   "name": "Agent Skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "rocco",
   "description": "Check and update global AI Agent Skills from the Omarchy bar",
   "kinds": ["bar-widget"],

@@ -8,8 +8,8 @@ import qs.Ui
 BarWidget {
   id: root
   moduleName: "rocco.agent-skills"
-  implicitWidth: button.implicitWidth
-  implicitHeight: button.implicitHeight
+  implicitWidth: root.vertical ? root.barSize : button.implicitWidth
+  implicitHeight: root.vertical ? button.implicitHeight : root.barSize
 
   property bool popupOpen: false
   property bool checking: false
@@ -92,6 +92,8 @@ BarWidget {
     id: button
     anchors.fill: parent
     bar: root.bar
+    fixedWidth: root.vertical ? root.barSize : -1
+    fixedHeight: root.vertical ? -1 : root.barSize
     active: root.updateCount > 0 || root.errorCode !== ""
     text: "󰆧"
     tooltipText: root.updating
@@ -120,8 +122,8 @@ BarWidget {
       radius: 3
       anchors.top: parent.top
       anchors.right: parent.right
-      anchors.topMargin: 4
-      anchors.rightMargin: 4
+      anchors.topMargin: root.vertical ? 5 : 4
+      anchors.rightMargin: root.vertical ? 6 : 4
       color: (root.checking || root.updating) ? Commons.Color.foreground : Commons.Color.urgent
 
       SequentialAnimation on opacity {
