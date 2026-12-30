@@ -2,16 +2,21 @@
   "schemaVersion": 1,
   "id": "rocco.agent-skills",
   "name": "Agent Skills",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "rocco",
   "description": "Check and update global AI Agent Skills from the Omarchy bar",
-  "kinds": ["bar-widget"],
-  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
   "barWidget": {
     "displayName": "Agent Skills",
     "description": "Check and update global AI Agent Skills",
     "category": "Tools",
     "allowMultiple": false,
     "defaultSection": "right"
-  }
+  },
+  "license": "MIT"
 }

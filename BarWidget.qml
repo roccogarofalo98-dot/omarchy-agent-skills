@@ -124,7 +124,7 @@ BarWidget {
       anchors.right: parent.right
       anchors.topMargin: root.vertical ? 5 : 4
       anchors.rightMargin: root.vertical ? 6 : 4
-      color: (root.checking || root.updating) ? Commons.Color.foreground : Commons.Color.urgent
+      color: (root.checking || root.updating) ? (root.bar ? root.bar.barForeground : Commons.Color.foreground) : Commons.Color.urgent
 
       SequentialAnimation on opacity {
         running: root.checking || root.updating
