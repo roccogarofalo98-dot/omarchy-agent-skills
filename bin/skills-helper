@@ -6,15 +6,15 @@ mkdir -p "$STATE_DIR"
 
 case "$1" in
   check)
-    if ! command -v npx >/dev/null 2>&1; then
-      echo '{"error":"missing_npx","total":0,"updates":[],"skills":[],"checkedAt":""}' > "$DATA_FILE"
+    if ! command -v skills >/dev/null 2>&1; then
+      echo '{"error":"missing_skills","total":0,"updates":[],"skills":[],"checkedAt":""}' > "$DATA_FILE"
       exit 0
     fi
     if ! command -v jq >/dev/null 2>&1; then
       echo '{"error":"missing_jq","total":0,"updates":[],"skills":[],"checkedAt":""}' > "$DATA_FILE"
       exit 0
     fi
-    OUT=$(npx --yes skills check -g --json 2>/dev/null)
+    OUT=$(skills check -g --json 2>/dev/null)
     if echo "$OUT" | jq -e 'type == "array"' >/dev/null 2>&1; then
       NOW=$(date +"%H:%M")
       echo "$OUT" | jq --arg now "$NOW" '{
@@ -27,10 +27,10 @@ case "$1" in
     fi
     ;;
   update)
-    if ! command -v npx >/dev/null 2>&1; then
+    if ! command -v skills >/dev/null 2>&1; then
       exit 1
     fi
-    npx --yes skills update -g -y >/dev/null 2>&1
+    skills update -g -y >/dev/null 2>&1
     STATUS=$?
     "$0" check
     exit $STATUS

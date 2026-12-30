@@ -1,17 +1,16 @@
 {
   "title": "Agent Skills",
   "tooltip.ok": "Agent Skills up to date\nLeft-click: open details\nRight-click: check now",
-  "tooltip.checking": "Checking Agent Skills updates…",
-  "tooltip.updating": "Updating Agent Skills…",
+  "tooltip.checking": "Checking Agent Skills updates\u2026",
+  "tooltip.updating": "Updating Agent Skills\u2026",
   "tooltip.error": "Agent Skills: missing dependencies\nLeft-click for details",
   "tooltip.updates": {
     "one": "%1 Agent Skill update available\nLeft-click: open details\nRight-click: check again",
     "other": "%1 Agent Skill updates available\nLeft-click: open details\nRight-click: check again"
   },
-  "status.checking": "Checking GitHub sources…",
-  "status.updating": "Updating skills in background…",
-  "status.error.npx": "Node.js / npx is not installed.\nInstall Node.js to check and update skills.",
-  "status.error.jq": "jq is not installed.\nRun: sudo pacman -S jq",
+  "status.checking": "Checking GitHub sources\u2026",
+  "status.updating": "Updating skills in background\u2026",
+  "status.error.jq": "jq is not installed.\nInstall jq using your system package manager.",
   "status.ok": {
     "one": "All %1 skill up to date",
     "other": "All %1 skills up to date"
@@ -23,5 +22,6 @@
   "checked.at": "Last checked at %1",
   "btn.check": "Check now",
   "btn.update": "Update all",
-  "btn.updating": "Updating…"
+  "btn.updating": "Updating\u2026",
+  "status.error.skills": "The skills CLI is not installed.\nRun: npm install -g skills"
 }

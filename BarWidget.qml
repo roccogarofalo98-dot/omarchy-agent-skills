@@ -181,8 +181,8 @@ BarWidget {
           ? strings.t("status.updating")
           : (root.checking
               ? strings.t("status.checking")
-              : (root.errorCode === "missing_npx"
-                  ? strings.t("status.error.npx")
+              : (root.errorCode === "missing_skills"
+                  ? strings.t("status.error.skills")
                   : (root.errorCode === "missing_jq"
                       ? strings.t("status.error.jq")
                       : (root.updateCount > 0

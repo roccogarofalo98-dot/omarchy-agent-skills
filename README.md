@@ -1,6 +1,6 @@
 # Agent Skills — Omarchy Bar Widget
 
-A native bar widget and popup card for [Omarchy](https://omarchy.org) to monitor and update global AI Agent Skills (`npx skills`) across Claude Code, Codex, Gemini CLI, OpenCode, and other compatible agents.
+A native bar widget and popup card for [Omarchy](https://omarchy.org) to monitor and update global AI Agent Skills (`skills`) across Claude Code, Codex, Gemini CLI, OpenCode, and other compatible agents.
 
 ## Features
 
